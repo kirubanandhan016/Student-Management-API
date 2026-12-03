@@ -113,7 +113,7 @@ GitHub Actions runs the same test suite on pushes and pull requests. Tests cover
 - Create, update, and delete endpoints are not implemented.
 - Authentication and authorization are outside this project's current scope.
 
-A useful next iteration would introduce Pydantic response models, SQLAlchemy 2.0, PostgreSQL persistence, Alembic migrations, and CRUD endpoints. The larger [InventoryX API](https://github.com/kirubanandhan016/inventoryx-fastapi) and [Job Portal API](https://github.com/kirubanandhan016/job-portal-api) demonstrate more advanced backend features.
+A useful next iteration would introduce Pydantic response models, SQLAlchemy 2.0, PostgreSQL persistence, Alembic migrations, and CRUD endpoints. The larger [InventoryX API](https://github.com/kirubanandhan016/inventory-management-api) and [Job Portal API](https://github.com/kirubanandhan016/job-portal-backend) demonstrate more advanced backend features.
 
 ## Author
 
